@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Météo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🌤️ Application Météo</h1>
+      <input type="text" id="city-input" placeholder="Entrez une ville..." />
+      <button id="search-btn">Rechercher</button>
+
+      <div class="weather-info">
+        <h2 id="city-name"></h2>
+        <img id="weather-icon" src="" alt="Icône météo" style="display: none" />
+        <p id="temperature"></p>
+        <p id="description"></p>
+      </div>
+
+      <p id="error-message" class="error"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
